@@ -5,8 +5,6 @@ node_modules/
 frontend/dist/
 
 # Secrets — every .env stays local
-.env
-.env.local
 .env.*.local
 
 # Uploaded report photos
@@ -16,3 +14,7 @@ backend/uploads/
 .DS_Store
 Thumbs.db
 *.log
+
+# Personal push-workflow notes — not part of the project
+PUSH_INSTRUCTIONS.md
+config.bat
